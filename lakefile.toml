@@ -1,0 +1,15 @@
+name = "CJClass"
+version = "0.1.0"
+defaultTargets = ["CJClass"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "CJClass"
